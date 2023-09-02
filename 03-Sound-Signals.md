@@ -20,3 +20,5 @@ To set up a start, select the Auto Signals tab in Racebox. This is a simple inte
 To begin the start sequence press the `Start Countdown` button. If any of the signals are in the past, Race box will ignore them. So it is possible to stop and restart a start sequence in the middle of a countdown if this is necessary.
 
 The next start time and time to the start and shown in the coloured boxes to make them easy to see. If anyone is over the line at the start you can use the `Hoot` button at the bottom left to signal this. If you need to add a start to the sequence due to a General Recall the `Add Start` button does this for you. Otherwise you can choose to stop the countdown and set up a new sequence.
+### Manual Signals
+This page has useful guidance on flags and special situations in which extra sound signals might be used. The buttons on this page can be used to make multiple sound signals with an even gap between them. Of course, the `Hoot` button at the bottom left can also be used.
