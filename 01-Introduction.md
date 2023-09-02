@@ -6,7 +6,7 @@ It is intended to provide support for a race team running club races or at open 
 
 It can be used on computers that run Python 3.x programs, which include:
 
-* Windows desktop and laptop computers
+* Windows 10 (or newer) desktop and laptop computers
 * Ubuntu/Debian/Linux desktop and laptop computers
 
 It may also run on:
