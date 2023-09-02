@@ -14,3 +14,9 @@ finishon2off = 0.25\
 defaultsequence = 0
 
 The start sequence that is selected by default can be changed. The "defaultsequence = 0" setting means that the first sequence will be selected, which is `10-5-Go`. Setting this to 1 selects `5-4-1-Go` and to 2 selects `3-2-1-Go` by default. Whatever the default setting, the race team can choose another sequence when starting the automated signals.
+### Auto Signals
+To set up a start, select the Auto Signals tab in Racebox. This is a simple interface, so you only need to set the time of the first start, the number of starts, and the start sequence you want to use.
+
+To begin the start sequence press the `Start Countdown` button. If any of the signals are in the past, Race box will ignore them. So it is possible to stop and restart a start sequence in the middle of a countdown if this is necessary.
+
+The next start time and time to the start and shown in the coloured boxes to make them easy to see. If anyone is over the line at the start you can use the `Hoot` button at the bottom left to signal this. If you need to add a start to the sequence due to a General Recall the `Add Start` button does this for you. Otherwise you can choose to stop the countdown and set up a new sequence.
