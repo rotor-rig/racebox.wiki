@@ -1,6 +1,35 @@
 To control hooters and make sound signals, Racebox works with USB relays, which are simply switches to turn an electric circuit on and off.
 
 To install support for a relay it is important to identify what type it is.
+### Serial Relays
+Serial relays communicate with the computer system via a serial port as the name suggests.
+
+To allow Python to talk to a serial post you must install support by typing:
+
+`pip3 install pyserial`
+
+(sometimes the command is just pip rather than pip3)
+
+Serial ports on Windows are named `COM1`, `COM2`, `COM3` etc. On Ubuntu and Debian, they are named `/dev/ttyUSB0`, `/dev/ttyUSB1` etc. 
+
+To check which port your device is using, in Windows you use the Device Manager and look in the serial ports section. On Ubuntu/Debian you can type `sudo dmesg` to see what messages were recorded by the system when the relay was plugged in.
+
+To tell Racebox which port to use, add this line to rbconfig.ini (in this case, for COM1) in the Relays section:
+
+`serialrelayport = COM1`
+
+To turn the relay on and off, the computer sends codes to the serial port in a certain order. These codes are stored in Racebox in `rbrelayconfig.py` in the `lib` folder, so you do not have to know what they are. But you do have to know the serial port the relay is using and the type of serial relay it is.
+
+Often the relays with a normal USB A connector are CH340 or CH341 devices. These work by default in Racebox (in other words, the `serialdriver` is assumed to be `ch340` if no config is set). The relays that have micro USB connectors are sometimes PL2303 devices. The relays from [KMTronic](https://www.kmtronic.com/usb-relays.html) are FT232R devices.
+
+If you have a PL2303 device add this line to `rbconfig.py` in the `Relays` section:
+
+`serialdriver = pl2303`
+
+and if you have the FT232R device add:
+
+`serialdriver = ft232r`
+
 ### HID Relays
 HID relays do not appear to work reliably with Python on Windows, so at this point they are not supported by Racebox. It may be possible to get the software module to work, but it is not straightforward. Therefore the instructions here relate to Linux systems only.
 
@@ -10,7 +39,7 @@ On Ubuntu and Debian systems, install **usbrelay** like this:
 
 `sudo apt install usbrelay`
 
-Installing usbrelay adds required HID libraries and solves some permissions issues on Linux platforms. Typing usbrelay in a terminal session should list your relay if it is plugged in. You can then check the details and check it is supported by Racebox.
+Installing **usbrelay** adds required HID libraries and solves some permissions issues on Linux platforms. Typing usbrelay in a terminal session should list your relay if it is plugged in. You can then check the details and check it is supported by Racebox.
 
 To install the Python HID support, in a terminal type:
 
