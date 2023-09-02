@@ -4,7 +4,7 @@ To install support for a relay it is important to identify what type it is.
 ### Serial Relays
 Serial relays communicate with the computer system via a serial port as the name suggests.
 
-To allow Python to talk to a serial post you must install support by typing:
+To allow Python to talk to a serial port you must install support by typing:
 
 `pip3 install pyserial`
 
