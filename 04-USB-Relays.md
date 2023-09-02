@@ -20,7 +20,7 @@ To tell Racebox which port to use, add this line to rbconfig.ini (in this case, 
 
 `serialrelayport = COM1`
 
-To turn the relay on and off, the computer sends codes to the serial port in a certain order. These codes are stored in Racebox in `rbrelayconfig.py` in the `lib` folder, so you do not have to know what they are. But you do have to know the type of serial relay it is.
+To turn the relay on and off, the computer sends codes to the serial port in a certain order. These codes are stored in Racebox in `rbrelayconfig.py` in the `lib` folder, so you do not have to know what they are. But you do have to know what type of serial relay it is.
 
 Often the relays with a normal USB A connector are CH340 or CH341 devices. These work by default in Racebox (in other words, the `serialdriver` is assumed to be `ch340` if no config is set). The relays that have micro USB connectors are sometimes PL2303 devices. The relays from [KMTronic](https://www.kmtronic.com/usb-relays.html) are FT232R devices.
 
