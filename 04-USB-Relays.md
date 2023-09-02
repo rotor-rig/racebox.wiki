@@ -12,7 +12,7 @@ To allow Python to talk to a serial port you must install support by typing:
 
 Serial ports on Windows are named `COM1`, `COM2`, `COM3` etc. On Ubuntu and Debian, they are named `/dev/ttyUSB0`, `/dev/ttyUSB1` etc. 
 
-To check which port your device is using, in Windows you use the Device Manager and look in the serial ports section. On Ubuntu/Debian you can type `sudo dmesg` to see what messages were recorded by the system when the relay was plugged in.
+To check which port your device is using and what type it is, in Windows you use the Device Manager and look in the serial ports section. On Ubuntu/Debian you can type `sudo dmesg` to see what messages were recorded by the system when the relay was plugged in.
 
 To tell Racebox which port to use, add this line to rbconfig.ini (in this case, for COM1) in the Relays section:
 
