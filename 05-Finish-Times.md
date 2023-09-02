@@ -5,8 +5,9 @@ To record a boat that does not complete the race successfully you can use the `N
 ### Close Finishes
 When a number of boats look like they finish within seconds of each other, you can use the `Approaching Boats` feature at the bottom of the page. This allows you to pre-enter a class and sail number for up to four boats that have not yet finished. When they cross the line, the `Finish` button next to the boat will make the finish sound signal, add the details in a new row on the finish times grid and clear the Approaching Boats details for that box, ready for it to be used again.
 ### Manually Saving Race Times and Details
-When the race is complete, the `Save Finishes` button writes two files, a CSV file (this can be imported into a spreadsheet) and a JSON file. These have the date and time in the filename to help identify them (for example, `finishes-20230831-2116.csv`). The JSON file format will be used for generating results when the Results feature is available. By default, these files are saved in your `Documents` folder, but that can be altered by changing entries under the `Files` heading in `rbconfig.ini` in the Racebox folder:
-
+When the race is complete, the `Save Finishes` button (bottom right) writes two files, a CSV file (this can be imported into a spreadsheet) and a JSON file. These have the date and time in the filename to help identify them (for example, `finishes-20230831-2116.csv`). The JSON file format will be used for generating results when the Results feature is available. By default, these files are saved in your `Documents` folder, but that can be altered by changing entries under the `Files` heading in `rbconfig.ini` in the Racebox folder:
+### Reset Finish Box
+When the race is over and you have saved the finish times, you can use the `Reset Finish Box` button (bottom right) to clear all details from the Finish Times page ready for the next race.
 `[Files]`\
 `finshfileusedefaultfolder = True`\
 `finishfilefolder = /Documents/`
