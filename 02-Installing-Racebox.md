@@ -15,5 +15,7 @@ Type `python3 racebox.py` in the terminal to start Racebox\
 Depending on your system, you can create a shortcut to the command `python3 racebox.py` so\
 the program can be easily started from the desktop or a menu option next time.
 
-Python can be installed from: [here](https://www.python.org/downloads/windows/) (for Windows)\
+Python can be installed from [here](https://www.python.org/downloads/windows/) (for Windows).\
 On Ubuntu/Debian or other Linux systems it is often already installed.
+
+**Note:** Python 2.7 may be installed on a Windows system by default. This should be uninstalled - it is an old version, not compatible with Racebox.
