@@ -1,5 +1,7 @@
 To control hooters and make sound signals, Racebox works with USB relays, which are simply switches to turn an electric circuit on and off.
 
+If Racebox recognises that a USB relay is plugged in and that the software support is working, the lightning symbol in the top right of the program will not have a line through it. You may still need to set the right driver for your device, even if Racebox can see the active relay. More on this further down the page.
+
 To install support for a relay it is important to identify what type it is.
 ### Serial Relays
 Serial relays communicate with the computer system via a serial port as the name suggests.
