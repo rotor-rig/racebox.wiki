@@ -1,9 +1,8 @@
-**Racebox** provides automated sound signals and finish timing for sailing races.
-
+### What Is Racebox?
+**Racebox** provides automated sound signals and finish timing for sailing races. It is intended to provide support for a race team running club races or at open meetings.
+### Screenshots
 An overview with screenshots can be seen at [the Rotor-Rig website](https://www.rotor-rig.com/racebox).
-
-It is intended to provide support for a race team running club races or at open meetings. 
-
+### What Computer And Software Is Needed?
 It can be used on computers that run Python 3.x programs, which include:
 
 * Windows 10 (or newer) desktop and laptop computers
