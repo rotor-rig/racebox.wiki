@@ -47,7 +47,7 @@ On Ubuntu and Debian systems, install **usbrelay** like this:
 
 Installing **usbrelay** adds required HID libraries and solves some permissions issues on Linux platforms. Typing usbrelay in a terminal session should list your relay if it is plugged in. You can then check the details and check it is supported by Racebox.
 
-To install the Python HID support, in a terminal type:
+You also need to install the Python HID support. In a terminal type:
 
 `pip install hid`
 
