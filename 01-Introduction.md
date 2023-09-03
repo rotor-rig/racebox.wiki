@@ -14,4 +14,5 @@ It may also run on:
 * Apple Macbooks
 
 but these have not yet been tested.
-
+### How Does Racebox Make Sound Signals?
+The Racebox program connects to USB relays, which are really just switches. It uses a relay to turn an electrical hooter or air horn on and off.
