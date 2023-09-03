@@ -1,3 +1,4 @@
+### Steps To Install
 The steps to install Racebox are:
 
 * Install Python 3.x (latest version) if it is not already installed
@@ -7,14 +8,14 @@ The steps to install Racebox are:
 
 This new folder should now contain `racebox.py` along with folders such as `lib`, `flags` and `images`\
 plus files such as `classes.json` and `README.md`
-
+### Start Racebox
 Open a command terminal and navigate to the folder where `racebox.py` is\
 Type `python3 racebox.py` in the terminal to start Racebox\
 (or possibly `python racebox.py` on Windows)
 
 Depending on your system, you can create a shortcut to the command `python3 racebox.py` so\
 the program can be easily started from the desktop or a menu option next time.
-
+### Downloading Python
 Python can be installed from [here](https://www.python.org/downloads/windows/) (for Windows).\
 On Ubuntu/Debian or other Linux systems it is often already installed.
 
