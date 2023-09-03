@@ -4,7 +4,7 @@ If Racebox recognises that a USB relay is plugged in and that the software suppo
 ### 5 Volts? 250 Volts?
 USB relays are rated for 5 volts and 250 volts. Typical descriptions say something like: `5v,10A / 250VAC,10A / 30VDC`. This is confusing, but what it means is it uses 5 volts to operate the switch and the circuit it controls can be anything up to a 10amp 250 volt (AC) mains circuit. A USB device only uses small voltages, this is why these devices specify 5 volts. But usually Racebox would be operating a horn system running 12 volt DC currents as this is typical of automotive devices, so these USB relays are well within their normal limits.
 ## Software Required
-To install support for a relay it is important to identify what type it is.
+To install support for a relay it is important to identify what type it is. When you purchase a relay the product description might may it is "driverless" - this is usually a HID relay. If the description talks about serial communications, COM ports, baud rates and AT commands it is likely a serial relay.
 ### Serial Relays
 Serial relays communicate with the computer system via a serial port as the name suggests.
 
