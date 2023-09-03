@@ -15,4 +15,4 @@ It may also run on:
 
 but these have not yet been tested.
 ### How Does Racebox Make Sound Signals?
-The Racebox program connects to USB [relays](https://en.wikipedia.org/wiki/Relay), which are really just switches. It uses a relay to turn an electrical hooter or air horn on and off.
+The Racebox program connects to USB [relays](https://en.wikipedia.org/wiki/Relay), which are computer-controlled switches. It uses a relay to turn an electrical hooter or air horn on and off.
