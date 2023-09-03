@@ -20,3 +20,23 @@ Python can be installed from [here](https://www.python.org/downloads/windows/) (
 On Ubuntu/Debian or other Linux systems it is often already installed.
 
 **Note:** Python 2.7 may be installed on a Windows system by default. This should be uninstalled - it is an old version, not compatible with Racebox.
+The Configuration File
+When you first start Racebox it creates a default configuration file in the Racebox folder (the one `racebox.py` is in). You use this file to fine-tune how Racebox works. It will be called `rbconfig.ini` and the contents will look like this:
+
+`[Signals]`
+`defaulton2off = 0.75`
+`finishon2off = 0.25`
+`defaultsequence = 0`
+
+`[Relays]`
+`serialrelayport = /dev/ttyUSB0`
+
+`[Files]`
+`finshfileusedefaultfolder = True`
+`finishfilefolder = /Documents/`
+
+In the [Signals] section `defaulton2off` controls the length of the hoot sound. Normally it is 0.75 of a second. The shorter sound for each finishing boat `finishon2off` is set to 0.25 of a second. These are good defaults, but you can change them if you wish.
+
+You will probably need to change settings in the [Relays] section for your USB relay - there is more on this in the USB Relays section of the documentation.
+
+The [Files] section is covered in the documents on Finishing Times.
