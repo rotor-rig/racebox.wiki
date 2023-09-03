@@ -2,7 +2,7 @@
 The steps to install Racebox are:
 
 * Install Python 3.x (latest version) if it is not already installed
-* Download the zip file for the latest release at https://github.com/rotor-rig/racebox/releases
+* Download the zip file for the latest Racebox release at https://github.com/rotor-rig/racebox/releases
 * Unzip the zip file (**important** - use the `keep folder structure` option) to a folder you choose such as `Documents`
 * This creates a new folder called (eg) `racebox-Racebox-230830-01` (you can rename this to `racebox` if you wish)
 
