@@ -39,4 +39,4 @@ In the [Signals] section `defaulton2off` controls the length of the hoot sound. 
 
 You will probably need to change settings in the [Relays] section for your USB relay - there is more on this in the USB Relays section of the documentation.
 
-The [Files] section is covered in the documents on Finishing Times.
+The [Files] section is covered in the documents on Finish Times.
