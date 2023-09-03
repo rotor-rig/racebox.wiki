@@ -35,7 +35,7 @@ When you first start Racebox it creates a default configuration file in the Race
 `finshfileusedefaultfolder = True`\
 `finishfilefolder = /Documents/`
 
-In the [Signals] section `defaulton2off` controls the length of the hoot sound. Normally it is 0.75 of a second. The shorter sound for each finishing boat `finishon2off` is set to 0.25 of a second. These are good defaults, but you can change them if you wish. The defaultsequence settings controls which sequence is shown by default in the Automated Signals page. Zero means the first sequence (10-5-Go). This is covered in more detail in the Sound Signals documentation.
+In the [Signals] section `defaulton2off` controls the length of the hoot sound. Normally it is 0.75 of a second. The shorter sound for each finishing boat `finishon2off` is set to 0.25 of a second. These are good defaults, but you can change them if you wish. The `defaultsequence` setting controls which sequence is shown by default in the Automated Signals page. Zero means the first sequence (10-5-Go). This is covered in more detail in the Sound Signals documentation.
 
 You will probably need to change settings in the [Relays] section for your USB relay - there is more on this in the USB Relays section of the documentation.
 
