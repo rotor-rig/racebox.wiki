@@ -23,16 +23,16 @@ On Ubuntu/Debian or other Linux systems it is often already installed.
 The Configuration File
 When you first start Racebox it creates a default configuration file in the Racebox folder (the one `racebox.py` is in). You use this file to fine-tune how Racebox works. It will be called `rbconfig.ini` and the contents will look like this:
 
-`[Signals]`
-`defaulton2off = 0.75`
-`finishon2off = 0.25`
+`[Signals]`\
+`defaulton2off = 0.75`\
+`finishon2off = 0.25`\
 `defaultsequence = 0`
 
-`[Relays]`
+`[Relays]`\
 `serialrelayport = /dev/ttyUSB0`
 
-`[Files]`
-`finshfileusedefaultfolder = True`
+`[Files]`\
+`finshfileusedefaultfolder = True`\
 `finishfilefolder = /Documents/`
 
 In the [Signals] section `defaulton2off` controls the length of the hoot sound. Normally it is 0.75 of a second. The shorter sound for each finishing boat `finishon2off` is set to 0.25 of a second. These are good defaults, but you can change them if you wish.
