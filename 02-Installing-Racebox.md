@@ -20,7 +20,7 @@ Python can be installed from [here](https://www.python.org/downloads/windows/) (
 On Ubuntu/Debian or other Linux systems it is often already installed.
 
 **Note:** Python 2.7 may be installed on a Windows system by default. This should be uninstalled - it is an old version, not compatible with Racebox.
-The Configuration File
+### The Configuration File
 When you first start Racebox it creates a default configuration file in the Racebox folder (the one `racebox.py` is in). You use this file to fine-tune how Racebox works. It will be called `rbconfig.ini` and the contents will look like this:
 
 `[Signals]`\
