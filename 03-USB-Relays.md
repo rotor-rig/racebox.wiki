@@ -1,6 +1,6 @@
 To control hooters and make sound signals, Racebox works with USB relays, which are simply switches to turn an electric circuit on and off.
 
-If Racebox recognises that a USB relay is plugged in and that the software support is working, the lightning symbol in the top right of the program will not have a line through it. You may still need to set the right driver for your device, even if Racebox can see the active relay. More on this further down the page.
+If Racebox recognises that a USB relay is plugged in and that the software support is working, the lightning symbol in the top right of the program will not have a line through it. You may still need to set the right driver for your device, even if Racebox can see the active relay, otherwise Racebox might send the wrong commands to it. More on this further down the page.
 ### 5 Volts? 250 Volts?
 USB relays are rated for 5 volts and 250 volts. Typical descriptions say something like: `5v,10A / 250VAC,10A / 30VDC`. This is confusing, but what it means is it uses 5 volts to operate the switch and the circuit it controls can be anything up to a 10amp 250 volt (AC) mains circuit. A USB device only uses small voltages, this is why these devices specify 5 volts. But usually Racebox would be operating a horn system running 12 volt DC currents as this is typical of automotive devices, so these USB relays are well within their normal limits.
 ## Software Required
