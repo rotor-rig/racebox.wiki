@@ -28,7 +28,7 @@ To turn the relay on and off, the computer sends codes to the serial port in a c
 
 * Relays with a normal USB A connector are usually CH340 or CH341 devices.
 * Relays that have micro USB connectors are sometimes PL2303 devices. 
-* Relays from [KMTronic](https://www.kmtronic.com/usb-relays.html) are FT232R devices.
+* Relays from [KMTronic](https://www.kmtronic.com/usb-relays.html) (FTDI devices) are FT232R devices.
 
 CH340 devices work by default in Racebox (in other words, the `serialdriver` is assumed to be `ch340` if no config is set). 
 
