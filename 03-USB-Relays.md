@@ -6,7 +6,7 @@ USB relays are rated for 5 volts and 250 volts. Typical descriptions say somethi
 ## Software Required
 To install support for a relay it is important to identify what type it is. When you purchase a relay the product description might say it is "driverless" - this is usually a HID relay. If the description talks about serial communications, COM ports, baud rates and AT commands it is likely a serial relay.
 ### Serial Relays
-Serial relays communicate with the computer system via a serial port as the name suggests.
+Serial relays communicate with the computer system via a serial port as the name suggests. But these days there isn't a real serial port - they were replaced many years ago by USB sockets (USB stands for universal serial bus). But the way the computer talks to the relay is the same as if the old serial port still existed. So when you plug in one of these relays, the computer sees it as a serial device.
 
 To allow Python to talk to a serial port you must install support by typing:
 
