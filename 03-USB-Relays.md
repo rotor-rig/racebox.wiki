@@ -32,7 +32,7 @@ To turn the relay on and off, the computer sends codes to the serial port in a c
 
 CH340 devices work by default in Racebox (in other words, the `serialdriver` is assumed to be `ch340` if no config is set). 
 
-If you have a PL2303 device add this line to `rbconfig.py` in the `Relays` section:
+If you have a PL2303 device add this line to `rbconfig.ini` in the `Relays` section:
 
 `serialdriver = pl2303`
 
