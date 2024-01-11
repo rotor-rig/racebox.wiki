@@ -68,7 +68,7 @@ To check the setup, plug in your relay and in a command prompt type:
 
 `usbrelay`
 
-this prints:
+this prints:\
 `Device Found`\
   `type: 16c0 05df`\
   `path: /dev/hidraw3`\
