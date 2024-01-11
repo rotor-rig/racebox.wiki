@@ -21,10 +21,10 @@ On Ubuntu/Debian or other Linux systems it is often already installed.
 
 **Note (Windows):** Python 2.7 may be installed on a Windows system by default. This should be uninstalled - it is an old version, not compatible with Racebox.
 
-**Note (Linux):** On Ubuntu the braille display kernel module prevents these serial devices working correctly\
+**Note (Linux):** On Ubuntu the braille display kernel module prevents serial devices working correctly\
 and should be removed. This is caused by a conflict between product ids:
 
-sudo apt remove brltty
+`sudo apt remove brltty`
 
 Once you have Python installed and working, you will probably want to use relays for the sound and lights - the next section of the Wiki covers the extra software you need for this.
 
