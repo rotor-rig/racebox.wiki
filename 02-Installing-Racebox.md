@@ -19,7 +19,15 @@ the program can be easily started from the desktop or a menu option next time.
 Python can be installed from [here](https://www.python.org/downloads/windows/) (for Windows).\
 On Ubuntu/Debian or other Linux systems it is often already installed.
 
-**Note:** Python 2.7 may be installed on a Windows system by default. This should be uninstalled - it is an old version, not compatible with Racebox.
+**Note (Windows):** Python 2.7 may be installed on a Windows system by default. This should be uninstalled - it is an old version, not compatible with Racebox.
+
+**Note (Linux):** On Ubuntu the braille display kernel module prevents these serial devices working correctly\
+and should be removed. This is caused by a conflict between product ids:
+
+sudo apt remove brltty
+
+Once you have Python installed and working, you will probably want to use relays for the sound and lights - the next section of the Wiki covers the extra software you need for this.
+
 ### The Configuration File
 When you first start Racebox it creates a default configuration file in the Racebox folder (the one `racebox.py` is in). You use this file to fine-tune how Racebox works. It will be called `rbconfig.ini` and the contents will look like this:
 
