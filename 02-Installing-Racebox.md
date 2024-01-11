@@ -54,4 +54,4 @@ You will probably need to change settings in the [Relays] section for your USB r
 
 The [Files] section is covered in the documents on Finish Times.
 
-The [Lights] sequence has a `defaultsequence` that works in the same way as [Signals]. The `flashonfor` and `flashofffor` settings let you adjust how the light flashes, but the defaults are usually good for most situations. The number is the time in seconds the light is on or off.
+The [Lights] section has a `defaultsequence` that works in the same way as [Signals]. The `flashonfor` and `flashofffor` settings let you adjust how the light flashes, but the defaults are usually good for most situations. The number is the time in seconds the light is on or off.
