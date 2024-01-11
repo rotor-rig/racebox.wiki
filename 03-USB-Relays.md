@@ -69,16 +69,16 @@ To check the setup, plug in your relay and in a command prompt type:
 `usbrelay`
 
 this prints:
-`Device Found`
-  `type: 16c0 05df`
-  `path: /dev/hidraw3`
-  `serial_number: `
-  `Manufacturer: www.dcttech.com`
-  `Product:      USBRelay2`
-  `Release:      100`
-  `Interface:    0`
-  `Number of Relays = 2`
-`BITFT_1=0`
+`Device Found`\
+  `type: 16c0 05df`\
+  `path: /dev/hidraw3`\
+  `serial_number: `\
+  `Manufacturer: www.dcttech.com`\
+  `Product:      USBRelay2`\
+  `Release:      100`\
+  `Interface:    0`\
+  `Number of Relays = 2`\
+`BITFT_1=0`\
 `BITFT_2=0`
 
 then:
