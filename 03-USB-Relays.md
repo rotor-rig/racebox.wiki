@@ -16,6 +16,9 @@ To allow Python to talk to a serial port you must install support by typing:
 
 (sometimes the command is just pip rather than pip3)
 
+(also you may need to add --break-system-packages as an option at\
+the end of the pip3 command - it is a long story)
+
 Serial ports on Windows are named `COM1`, `COM2`, `COM3` etc. On Ubuntu and Debian, they are named `/dev/ttyUSB0`, `/dev/ttyUSB1` etc. 
 
 To check which port your device is using and what type it is, in Windows you use the Device Manager and look in the serial ports section. On Ubuntu/Debian you can type `sudo dmesg` to see what messages were recorded by the system when the relay was plugged in.
@@ -58,3 +61,40 @@ You also need to install the Python HID support. In a terminal type:
 `pip install hid`
 
 As only one HID relay is supported, this should now work by default if you plug it in and start Racebox.
+
+These instructions about the HID package may be useful: [PyPi HID](https://pypi.org/project/hid/)
+
+To check the setup, plug in your relay and in a command prompt type:
+
+`usbrelay`
+
+this prints:
+`Device Found`
+  `type: 16c0 05df`
+  `path: /dev/hidraw3`
+  `serial_number: `
+  `Manufacturer: www.dcttech.com`
+  `Product:      USBRelay2`
+  `Release:      100`
+  `Interface:    0`
+  `Number of Relays = 2`
+`BITFT_1=0`
+`BITFT_2=0`
+
+then:
+
+`usbrelay BITFT_1=1`
+
+turns on the first relay and:
+
+`usbrelay BITFT_1=0`
+
+turns it off.
+
+NB usbrelay does not show information for USB serial relays, only HID.
+
+To work on Linux the user must be in the dialout group\
+(some docs also suggest plugdev) - you may already have this permission\
+but if not:
+
+sudo usermod -a -G dialout myusername
