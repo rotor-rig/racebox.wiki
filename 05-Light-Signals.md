@@ -1,4 +1,4 @@
-# Introduction
+# Using Lights
 Light signals are a useful addition to a start sequence that can help competitors know which part of the sequence is active. To use lights you can attach one light to the second channel of the relay. Racebox always uses the first channel for sound signals and the second channel for lights.
 
 At present, there is only one light sequence available called:
