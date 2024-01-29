@@ -53,7 +53,7 @@ In Racebox, you can specify the "abcd" protocol in `rbconfig.ini` in the `Relays
 
 This sends simple commands to the micro-controller. An **A** means turn on the first channel and an **a** means turn off the first channel. A **B** means turn on the second channel (etc). You can probably set up many different micro-controllers and relays to work with the ABCD protocol, but so far only the Arduino UNO with the 4 Relays Shield has been tested.
 
-Arduino use serial communications with a computer, so you will need to set the correct port. The ports mentioned above for serial USB relays are likely to work, but if you have set up the Arduino and uploaded a sketch to it you will already have set a serial port do that, so the same process applies with Racebox. Just be aware that if you use both the Arduino IDE and Racebox at the same time, your computer may temporarily assign a second COM port to Racebox to avoid a conflict - this can cause confusion!
+Arduino use serial communications with a computer, so you will need to set the correct port. The ports mentioned above for serial USB relays are likely to work, but if you have set up the Arduino and uploaded a sketch to it you will already have set a serial port do that, so the same port should work with Racebox. Just be aware that if you use both the Arduino IDE and Racebox at the same time, your computer may temporarily assign a second COM port to Racebox to avoid a conflict - this can cause confusion!
 
 ### HID Relays
 HID relays do not appear to work reliably with Python on Windows, so at this point they are not supported by Racebox. It may be possible to get the software module to work, but it is not straightforward. Therefore the instructions here relate to Linux systems only.
