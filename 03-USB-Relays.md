@@ -44,7 +44,8 @@ If you have a PL2303 device add this line to `rbconfig.ini` in the `Relays` sect
 and if you have the FT232R device add:
 
 `serialdriver = ft232r`
-
+### Arduino Micro-controllers
+A micro-controller is a good choice for interfacing Racebox with a relay. It avoids the platform issues that can be faced using serial and HID USB relays. The controller needs to have an appropriate sketch to interpret the Racebox commands and send the right signal to the relay. But another Rotor-Rig repository on Github already has one you can use [here](https://github.com/rotor-rig/arduino/tree/main/serial/relay-serial.cpp).  
 ### HID Relays
 HID relays do not appear to work reliably with Python on Windows, so at this point they are not supported by Racebox. It may be possible to get the software module to work, but it is not straightforward. Therefore the instructions here relate to Linux systems only.
 
